@@ -1,0 +1,9 @@
+<p>studentlist works!</p>
+<h2>Student List</h2>
+<ul>
+    <li *ngFor="let s of students">
+        {{s.name}}
+        <button (click)="viewDetails(s.id)">View Details</button>
+    </li>
+</ul>
+<router-outlet></router-outlet>
